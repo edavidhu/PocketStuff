@@ -11,6 +11,8 @@ dependencies:
     sdk: flutter
   sensors_plus: ^7.0.0
   vibration: ^2.0.0
+  device_info_plus: ^10.1.2
+  audioplayers: ^6.0.0
 
 dev_dependencies:
   flutter_test:
@@ -21,3 +23,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/images/
+    - assets/images/söralátétek/
+    - assets/images/vonalzok/
+    - assets/images/italok/
+    - assets/images/italok/sounds/
